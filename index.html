@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mafio Sierra LaTarx | Portfólio & Apresentação</title>
   
-  <!-- Fontes do Google -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
@@ -81,8 +80,7 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-
-    /* Botões das Abas na Navegação */
+    
     nav button {
       background: none;
       border: none;
@@ -101,19 +99,18 @@
       color: var(--text-main);
     }
 
-    /* Estilo do botão da aba selecionada */
     nav button.active {
       color: #fff;
       background: rgba(134, 206, 203, 0.2);
       border: 1px solid var(--secondary-color);
     }
     .tab-content {
-      display: none; /* Esconde o conteúdo das abas por padrão */
+      display: none;
       animation: fadeIn 0.4s ease-in-out;
     }
 
     .tab-content.active {
-      display: block; /* Exibe apenas a aba ativa */
+      display: block;
     }
 
     @keyframes fadeIn {
@@ -259,7 +256,7 @@
       <nav>
         <button class="tab-btn active" onclick="openTab(event, 'sobre')">Sobre Mim</button>
         <button class="tab-btn" onclick="openTab(event, 'projetos')">Projetos</button>
-        <button class="tab-btn" onclick="openTab(event, 'fotografia')">Fotografia & Edição</button>
+        <button class="tab-btn" onclick="openTab(event, 'fotografia')">Drinks da casa</button>
       </nav>
     </header>
     <section class="hero">
@@ -310,13 +307,37 @@
     </div>
 
     <div id="fotografia" class="tab-content">
-      <h2 class="section-title">📸 Fotografia & Edição</h2>
+      <h2 class="section-title">🍸 Leonida Mojito</h2>
       <div class="grid">
         <div class="card">
-          <h3>📷 Portfólio Visual</h3>
-          <p>Registros de fotografia, tratamentos de cor e manipulação visual digital.</p>
+          <h3>🍋‍🟩 Um limão siciliano</h3>
+          <p><a href="https://files.catbox.moe/u45iw8.torrent">🍋‍🟩</a>Aproximadamente 15ml de suco de limão fresco.</p>
         </div>
       </div>
+      
+      <div class="grid">
+        <div class="card">
+          <h3>🍺Vodka Cicron ou Comum</h3>
+          <p><a href="https://vodka.build">🍺</a>Para um bom drink, use 40ml.</p>
+        </div>
+      </div>
+      
+       <div class="grid">
+        <div class="card">
+          <h3>🧃Laranjas</h3>
+          <p><a href="https://gofile.io/d/YQPWkQhS">🧃</a>15ml de suco de laranja</p>
+        </div>
+      </div>
+      
+       <div class="grid">
+        <div class="card">
+          <h3>📝 Como fazer?</h3>
+          <p> ● Pegue o suco de laranja e misture direto no limão siciliano</p>
+          <p> ● Após mistura os dois, use a Vodka como base para seu drink.</p>
+          <p> ● Misture os sucos com a Vodka e experimente aos poucos até o drink ficar de seu agrado.</p>
+        </div>
+      </div>
+      
     </div>
 
   </div>
@@ -328,7 +349,6 @@
   <script>
   
     function openTab(event, tabId) {
-      // 1. Esconde todo o conteúdo das abas
       const contents = document.querySelectorAll('.tab-content');
       contents.forEach(content => content.classList.remove('active'));
 
